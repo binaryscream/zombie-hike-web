@@ -8,9 +8,9 @@ Stand: 4. Dezember 2026 · [English version below](#privacy-policy-for-the-zombi
 
 ## Verantwortlicher
 
-Rico Kullmann
-Lessingstraße 20
-01809 Heidenau
+Rico Kullmann<br>
+Lessingstraße 20<br>
+01809 Heidenau<br>
 Deutschland
 
 E-Mail: [zombie-hike@ricokullmann.de](mailto:zombie-hike@ricokullmann.de)
