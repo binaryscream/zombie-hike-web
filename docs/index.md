@@ -19,6 +19,25 @@ Zombie-Hike die Hauptansicht nach unten ziehen.
 
 **Keine Warnungen.** Erlaube Mitteilungen in den iOS-Einstellungen → Mitteilungen → Zombie-Hike.
 
+**Warnungen zur falschen Zeit.** Unter Einstellungen → Warnungen stellst du ein, wann die Abendbilanz kommt
+(17 bis 22 Uhr) und wann Ruhe ist (Standard: 22 bis 7 Uhr). Was in der Ruhezeit fällig wird, meldet sich danach.
+
+**Barrikade direkt aus der Mitteilung.** Liegt eine Barrikade in deinem Inventar, halte die Mitteilung
+„Funkspruch: Horde in Hörweite“ gedrückt und tippe auf „Barrikade errichten“. Die Horde bleibt dann 24 Stunden
+stehen, ohne dass du die App öffnest. Eine zweite Mitteilung bestätigt es.
+
+**Was passiert, wenn mich die Horde einholt?** Du verlierst 3 km, danach steht die Horde 8 km hinter dir. Warst
+du lange nicht in der App, kann das mehrmals nacheinander passieren – aber höchstens dreimal am Stück, danach
+hast du wieder Abstand. Hinter den Start des Kapitels wirft dich nichts zurück.
+
+**Wozu dient Verbandszeug?** Mit Verbandszeug im Inventar verlierst du bei der nächsten Einholung keine Strecke.
+Es wird von selbst verbraucht, eins je Einholung. Herstellen kannst du es unter Sammlung → Inventar für
+5 Vorräte.
+
+**Fortschritt teilen.** Tippe in der Hauptansicht unten auf die Zahlenzeile und in der Statistik oben rechts auf
+das Teilen-Symbol. Die App erstellt ein Bild mit Tag, Kapitel, Strecke und Vorsprung. Es verlässt dein iPhone
+nur, wenn du es selbst verschickst.
+
 **Meilen statt Kilometer (oder umgekehrt).** In der App unter Einstellungen → Einheiten.
 
 ---
@@ -39,5 +58,23 @@ Apps → Zombie-Hike and turn on all categories (distance, steps, flights climbe
 Zombie-Hike's main screen.
 
 **No alerts.** Allow notifications in iOS Settings → Notifications → Zombie-Hike.
+
+**Alerts at the wrong time.** Under Settings → Warnings you choose when the evening check-in arrives (5 PM to
+10 PM) and when quiet hours are (default: 10 PM to 7 AM). Anything due during quiet hours arrives afterwards.
+
+**Build a barricade right from the notification.** If you have a barricade in your inventory, touch and hold
+the notification “Radio message: horde within earshot” and tap “Build barricade”. The horde then stops for 24 hours
+without you opening the app. A second notification confirms it.
+
+**What happens when the horde catches me?** You lose 3 km (about 1.9 mi), then the horde is 8 km (about 5 mi)
+behind you. If you have been away for a long time this can happen several times in a row – but three times at
+most, after that you have a lead again. Nothing throws you back behind the start of the chapter.
+
+**What are bandages for?** With bandages in your inventory you lose no distance the next time you are caught.
+They are used up automatically, one per catch. You craft them under Collection → Inventory for 5 supplies.
+
+**Share your progress.** Tap the row of numbers at the bottom of the main screen, then the share icon at the top
+right of Statistics. The app creates an image with day, chapter, distance and lead. It only leaves your iPhone
+when you send it yourself.
 
 **Miles instead of kilometers (or the other way round).** In the app under Settings → Units.
