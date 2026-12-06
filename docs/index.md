@@ -4,7 +4,7 @@ title: Zombie-Hike
 
 # Zombie-Hike
 
-iOS-Spiel: Deine echte Geh- und Laufstrecke aus Apple Health bringt dich auf der Flucht von Dresden über die
+iOS-Spiel: Deine echte Geh- und Laufstrecke aus Apple Health bringt dich auf der Flucht von Elbfort über die
 Alpen bis ans Meer voran – und eine Zombie-Horde folgt dir Tag und Nacht. Kostenlos, ohne Konto, ohne Werbung,
 ohne Tracking.
 
@@ -26,7 +26,7 @@ Zombie-Hike die Hauptansicht nach unten ziehen.
 # Zombie-Hike (English)
 
 An iOS game: your real walking and running distance from Apple Health moves you along an escape route from
-Dresden across the Alps to the sea – while a zombie horde follows you day and night. Free, no account, no ads,
+Elbfort across the Alps to the sea – while a zombie horde follows you day and night. Free, no account, no ads,
 no tracking.
 
 - [Privacy Policy](datenschutz#privacy-policy-for-the-zombie-hike-app)
