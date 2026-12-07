@@ -30,6 +30,10 @@ stehen, ohne dass du die App öffnest. Eine zweite Mitteilung bestätigt es.
 du lange nicht in der App, kann das mehrmals nacheinander passieren – aber höchstens dreimal am Stück, danach
 hast du wieder Abstand. Hinter den Start des Kapitels wirft dich nichts zurück.
 
+**Wie bekomme ich einen Ruhetag?** Ein Ruhetag lässt die Horde 24 Stunden rasten. Zum Spielstart liegt einer
+bereit; jeden weiteren verdienst du dir mit 5 erfüllten Tageszielen. Die Tage müssen nicht am Stück sein. Mehr
+als einer lässt sich nicht ansparen, und die zwei Tage, die ein Ruhetag abdeckt, zählen nicht mit.
+
 **Wozu dient Verbandszeug?** Mit Verbandszeug im Inventar verlierst du bei der nächsten Einholung keine Strecke.
 Es wird von selbst verbraucht, eins je Einholung. Herstellen kannst du es unter Sammlung → Inventar für
 5 Vorräte.
@@ -69,6 +73,10 @@ without you opening the app. A second notification confirms it.
 **What happens when the horde catches me?** You lose 3 km (about 1.9 mi), then the horde is 8 km (about 5 mi)
 behind you. If you have been away for a long time this can happen several times in a row – but three times at
 most, after that you have a lead again. Nothing throws you back behind the start of the chapter.
+
+**How do I get a rest day?** A rest day makes the horde rest for 24 hours. One is ready when the game starts;
+you earn each further one by reaching your daily goal on 5 days. The days don’t have to be in a row. You can’t
+save up more than one, and the two days a rest day covers don’t count.
 
 **What are bandages for?** With bandages in your inventory you lose no distance the next time you are caught.
 They are used up automatically, one per catch. You craft them under Collection → Inventory for 5 supplies.
