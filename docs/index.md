@@ -34,6 +34,12 @@ hast du wieder Abstand. Hinter den Start des Kapitels wirft dich nichts zurück.
 bereit; jeden weiteren verdienst du dir mit 5 erfüllten Tageszielen. Die Tage müssen nicht am Stück sein. Mehr
 als einer lässt sich nicht ansparen, und die zwei Tage, die ein Ruhetag abdeckt, zählen nicht mit.
 
+**Was mache ich, wenn ich krank bin oder verreise?** Bezieh ein Versteck (Karte „Versteck“ in der Hauptansicht).
+Solange du dort bist, steht das ganze Spiel still: Die Horde verliert deine Spur und bleibt stehen, deine Serie
+reißt nicht – dafür zählen deine Schritte in der Zeit auch nicht. Du bleibst mindestens 3 Tage und kannst es
+danach jederzeit verlassen; nach 14 Tagen fliegt es von selbst auf, und die Horde läuft wieder. Das nächste
+Versteck ist erst 14 Tage später möglich.
+
 **Wozu dient Verbandszeug?** Mit Verbandszeug im Inventar verlierst du bei der nächsten Einholung keine Strecke.
 Es wird von selbst verbraucht, eins je Einholung. Herstellen kannst du es unter Sammlung → Inventar für
 5 Vorräte.
@@ -77,6 +83,12 @@ most, after that you have a lead again. Nothing throws you back behind the start
 **How do I get a rest day?** A rest day makes the horde rest for 24 hours. One is ready when the game starts;
 you earn each further one by reaching your daily goal on 5 days. The days don’t have to be in a row. You can’t
 save up more than one, and the two days a rest day covers don’t count.
+
+**What do I do when I’m ill or away?** Move into a hideout (the “Hideout” card on the main screen). While you
+are there the whole game stands still: the horde loses your trail and stops, and your streak is kept – but your
+steps don’t count during that time either. You stay for at least 3 days and can leave at any time after that;
+after 14 days the hideout is discovered and the horde moves again. The next hideout is only possible 14 days
+later.
 
 **What are bandages for?** With bandages in your inventory you lose no distance the next time you are caught.
 They are used up automatically, one per catch. You craft them under Collection → Inventory for 5 supplies.
